@@ -1,0 +1,25 @@
+.mp3player{background-color: rgba(107, 102, 102, 0.384);
+display: flex;
+flex-direction: column;
+padding: 25px;}
+
+
+img{border :solid 5px rgba(255, 0, 0, 0.384) ;
+height: 250px;
+border-radius: 25%;
+}
+h1{
+    margin-left: 50px;
+}
+
+p{
+
+    margin-left: 100px;
+
+}
+
+audio { margin-left: 50px;}
+
+input[type="range"]{margin-left: 50px;
+    width: 300px;}
+
